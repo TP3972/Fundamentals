@@ -1,3 +1,5 @@
+# Created : Thursday 25 September 2025 03:54:13 PM 
+# Unfinished buggy version
 from tkinter import *
 import random
 main_menu = Tk()
